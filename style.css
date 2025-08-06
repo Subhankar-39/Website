@@ -1,0 +1,221 @@
+/* Reset and base styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+}
+
+/* Header */
+.header {
+  background-color: #00bcd4;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.title {
+  color: aliceblue;
+  font-size: 48px;
+}
+
+.headerelm {
+  color: white;
+  margin: 0 15px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.headerelm:hover {
+  color: #4013c9;
+}
+
+/* Main body */
+.first-body {
+  background-image: url('https://dragons-group.com/wp-content/themes/dragons/image/blue-bubble.webp');
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+  background-color: white;
+  gap: 40px;
+}
+
+
+/* Image section */
+.fbimage img {
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Form section */
+.form {
+  border: 4px solid #00bcd4;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+  font-size: 50px;
+  margin-bottom: 30px;
+  color: #333;
+  text-align: center;
+}
+
+.form-group label {
+  display: block;
+  font-size: 24px;
+  margin: 20px 0 10px;
+}
+
+.form-group input {
+  width: 100%;
+  height: 45px;
+  font-size: 18px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Button styling (optional) */
+.form button {
+  margin-top: 30px;
+  width: 100%;
+  height: 50px;
+  background-color: #00bcd4;
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background-color: #0097a7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .first-body {
+    flex-direction: column;
+    padding: 30px 10px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 20px;
+  }
+
+  .headerelm {
+    margin: 10px 0;
+  }
+
+  .form {
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .form-title {
+    font-size: 36px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 32px;
+}
+
+.griditem {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px #0078d7;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.griditem:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.griditem img {
+  width: 200px;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.griditem h3 {
+  margin: 10px 0 6px 0;
+  font-size: 1.2em;
+  color: #222;
+}
+
+.griditem p {
+  margin: 0 0 12px 0;
+  color: #555;
+}
+
+.BuyButton {
+  background: #0078d7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.2s;
+}
+
+.BuyButton:hover {
+  background: #000000;
+}
+
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: inline-flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.footer-link {
+  color: #00bcd4;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
